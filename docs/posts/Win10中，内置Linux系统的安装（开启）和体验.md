@@ -1,7 +1,7 @@
 ---
 title: Win10中，内置Linux系统的安装（开启）和体验
 date: 2016-12-14
-cover: //cdn.smallyoung.cn/article/cover/a84c9c786d0d44da8aea9eb53f47769a.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/a84c9c786d0d44da8aea9eb53f47769a.jpg
 category: 其他
 tags:
   - Win

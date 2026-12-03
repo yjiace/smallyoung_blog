@@ -1,7 +1,7 @@
 ---
 title: java：Excel操作之Excel下载导出
 date: 2016-11-06
-cover: //cdn.smallyoung.cn/article/cover/e7acc26b5a014584aece50bfde4605bc.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/e7acc26b5a014584aece50bfde4605bc.jpg
 category: 后端开发
 tags:
   - Java

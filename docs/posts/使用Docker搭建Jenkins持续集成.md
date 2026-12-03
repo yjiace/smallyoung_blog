@@ -1,7 +1,7 @@
 ---
 title: 使用Docker搭建Jenkins持续集成
 date: 2021-09-17
-cover: //cdn.smallyoung.cn/article/cover/14bd580620c54e62acfd884ba40ab18d.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/14bd580620c54e62acfd884ba40ab18d.jpg
 category: Docker
 tags:
   - Docker
@@ -36,7 +36,7 @@ author: smallyoung
 docker search jenkins
 ```
 
-![查询Jenkins镜像](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/d36795116a5c470d94a65a5e44828a24.png!/format/webp)
+![查询Jenkins镜像](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/d36795116a5c470d94a65a5e44828a24.png)
 
 > 建议使用的Docker映像是`jenkinsci/blueocean image`(来自 `the Docker Hub repository`)。 该镜像包含当前的长期支持 (LTS) 的Jenkins版本 （可以投入使用） ，捆绑了所有Blue Ocean插?件和功能。这意味着你不需要单独安装Blue Ocean插件。
 
@@ -66,7 +66,7 @@ docker run -d --restart=always
 
 如果 jenkins 容器需要实例化其他Docker容器，则该守护进程（`-v /var/run/docker.sock:/var/run/docker.sock`）是必需的。 如果运行声明式管道，其语法包含agent部分用 docker 。例如， agent { docker { … } } 此该守护进程同样也是必需的。
 
-![启动 Jenkins](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/b0057d26ef3c44f4975009a596a14e78.png!/format/webp)
+![启动 Jenkins](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/b0057d26ef3c44f4975009a596a14e78.png)
 
 ### 3、查看启动日志和登录密码
 
@@ -74,7 +74,7 @@ docker run -d --restart=always
 
 首先我们需要使用 `docker ps` 命令获取服务的`container id`
 
-![docker ps](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/cbc78acf01dc452591e701f50e32fe24.png!/format/webp)
+![docker ps](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/cbc78acf01dc452591e701f50e32fe24.png)
 
 然后使用 `docker logs` 命令查看启动日志，其中 -f 表示跟踪日志输出
 
@@ -82,11 +82,11 @@ docker run -d --restart=always
 docker logs -f 91b6dbb50413
 ```
 
-![启动日志](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/e73f445f21be4617beac3caad6ce0d34.png!/format/webp)
+![启动日志](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/e73f445f21be4617beac3caad6ce0d34.png)
 
 日志输出中的`2ff2d857a7cb4f40b20ba393b16c1872`就是我们初始化系统用到的密码。此时我们访问地址 `http://ip:8082`
 
-![登录系统](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/ce214a6d8e334b4cb631d3c433c678e6.png!/format/webp)
+![登录系统](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/ce214a6d8e334b4cb631d3c433c678e6.png)
 
 
 我们也可以通过登录界面的提示，进入容器内部查询密码
@@ -98,23 +98,23 @@ cat /var/jenkins_home/secrets/initialAdminPassword
 
 ```
 
-![容器内部查询密码](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/7e387d29acc74cb5ac7741118e425013.png!/format/webp)
+![容器内部查询密码](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/7e387d29acc74cb5ac7741118e425013.png)
 
 
 ### 3、初始化系统
 
 在输入密码，点击继续后，会进入选择插件页面，此时我们选择安装推荐的插件 即可。
 
-![安装推荐的插件](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/dbb052de892c4d61b920ee530ff3152e.png!/format/webp)
+![安装推荐的插件](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/dbb052de892c4d61b920ee530ff3152e.png)
 
-![安装中](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/66a8421caffe4b01bcffec7cd1f1b521.png!/format/webp)
+![安装中](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/66a8421caffe4b01bcffec7cd1f1b521.png)
 
 ### 4、设置账号密码
 
 安装完成后会自动进入设置账号密码页面，此时我们设置好账号、密码保存完成即可。
 
-![设置账号密码](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/f4db3288427e4f1d85ea602f51b39216.png!/format/webp)
+![设置账号密码](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/f4db3288427e4f1d85ea602f51b39216.png)
 
-![开始使用](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/e285c52ad5804e44938308a8cc2c6304.png!/format/webp)
+![开始使用](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/e285c52ad5804e44938308a8cc2c6304.png)
 
-![首页](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/ae1588807e2942168ae0413d95e4b5ad.png!/format/webp)
+![首页](//cdn.smallyoung.cn/article/61440025e4b07c4e9d6594a7/ae1588807e2942168ae0413d95e4b5ad.png)

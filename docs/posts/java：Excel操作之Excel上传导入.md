@@ -1,7 +1,7 @@
 ---
 title: java：Excel操作之Excel上传导入
 date: 2016-11-06
-cover: //cdn.smallyoung.cn/article/cover/8eca86dd27e349d1bdc4839de8958d7c.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/8eca86dd27e349d1bdc4839de8958d7c.jpg
 category: 后端开发
 tags:
   - Java

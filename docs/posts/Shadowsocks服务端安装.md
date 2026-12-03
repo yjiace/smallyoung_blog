@@ -1,7 +1,7 @@
 ---
 title: Shadowsocks服务端安装
 date: 2021-03-08
-cover: //cdn.smallyoung.cn/article/cover/5f807c3ce0bb4fda9884eeb7d1a8ba9f.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/5f807c3ce0bb4fda9884eeb7d1a8ba9f.jpg
 category: 其他
 tags:
   - Shadowsocks
@@ -21,7 +21,7 @@ apt-get install python-pip
 
 > 有时我们直接安装python-pip会出现错误
 
-![python-pip错误](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/2ffa33424f7948a38d34417e9efbc4e8.png!/format/webp)
+![python-pip错误](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/2ffa33424f7948a38d34417e9efbc4e8.png)
 
 此时需要我们先执行下 update
 
@@ -39,11 +39,11 @@ apt-get update
 pip install git+https://github.com/shadowsocks/shadowsocks.git@master
 ```
 
-![安装shadowsocks](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/665ace4d724d417da4878fe7c23190ba.png!/format/webp)
+![安装shadowsocks](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/665ace4d724d417da4878fe7c23190ba.png)
 
 安装后，我们可以通过ssserver --version查看版本信息
 
-![版本信息](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/b4cb079b53434e2ab874ec850d171db5.png!/format/webp)
+![版本信息](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/b4cb079b53434e2ab874ec850d171db5.png)
 
 
 ## 三、配置shadowsocks
@@ -92,7 +92,7 @@ ssserver -c /etc/shadowsocks.json -d restart
 ps -ef | grep ssserver | grep -v ps | grep -v grep
 ```
 
-![启动](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/38aca6e10455444489d1a0e518d7a887.png!/format/webp)
+![启动](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/38aca6e10455444489d1a0e518d7a887.png)
 
 ## 五、定时重启
 
@@ -100,7 +100,7 @@ ps -ef | grep ssserver | grep -v ps | grep -v grep
 crontab -u root -e
 ```
 
-![定时重启](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/f7ab78241f4e422692d26e99b0cb3945.png!/format/webp)
+![定时重启](//cdn.smallyoung.cn/article/6040635ae4b0bf4688e54f1c/f7ab78241f4e422692d26e99b0cb3945.png)
 
 然后在编辑器输入 `0 0 1 * * /etc/init.d/shadowsocks restart`
 

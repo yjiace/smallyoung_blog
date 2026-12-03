@@ -1,7 +1,7 @@
 ---
 title: 个人电脑变成服务器，使用Ngrok将本地Web服务映射到外网
 date: 2016-11-08
-cover: //cdn.smallyoung.cn/article/cover/0803950bf1dd4d28a66050d0a4b8701f.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/0803950bf1dd4d28a66050d0a4b8701f.jpg
 category: 其他
 tags:
   - Nginx

@@ -1,7 +1,7 @@
 ---
 title: 使用Docker搭建Maven私服nexus3
 date: 2021-09-13
-cover: //cdn.smallyoung.cn/article/cover/11f4366b4e864991a094519b6c9613f1.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/11f4366b4e864991a094519b6c9613f1.jpg
 category: Docker
 tags:
   - Docker
@@ -21,7 +21,7 @@ author: smallyoung
 docker pull sonatype/nexus3
 ```
 
-![拉取镜像](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/a7e135792c694fb99c05f97e3843ee6f.png!/format/webp)
+![拉取镜像](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/a7e135792c694fb99c05f97e3843ee6f.png)
 
 ## 三、启动镜像
 
@@ -29,7 +29,7 @@ docker pull sonatype/nexus3
 docker run -d --name=nexus3 --restart=always -p 8081:8081 -v /mnt/nexus3/data:/var/nexus-data sonatype/nexus3
 ```
 
-![启动镜像](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/ebedfe3ebaa74f53a531b5b53486a018.png!/format/webp)
+![启动镜像](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/ebedfe3ebaa74f53a531b5b53486a018.png)
 
 * -d：表示后台运行
 * --name： 表示为docker容器起的别名
@@ -43,7 +43,7 @@ docker run -d --name=nexus3 --restart=always -p 8081:8081 -v /mnt/nexus3/data:/v
  docker logs sonatype/nexus3
  ```
 
-![查看日志](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/e82ac51321614da09254058b1da58cb9.png!/format/webp)
+![查看日志](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/e82ac51321614da09254058b1da58cb9.png)
 
 ## 四、登录系统
 
@@ -58,9 +58,9 @@ docker exec -it sonatype/nexus3 /bin/bash
 cat /nexus-data/admin.password
 ```
 
-![查看密码](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/357bf71dd2f24d369eb28761935fec50.png!/format/webp)
+![查看密码](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/357bf71dd2f24d369eb28761935fec50.png)
 
-![登录系统](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/f61c87527a424cdd806ee81d4df6ed4c.png!/format/webp)
+![登录系统](//cdn.smallyoung.cn/article/613f038ce4b07c4e9d6594a2/f61c87527a424cdd806ee81d4df6ed4c.png)
 
 ## 五、配置setting
 

@@ -1,7 +1,7 @@
 ---
 title: 访问Mysql出错Connection closed by foreign host
 date: 2022-03-02
-cover: //cdn.smallyoung.cn/article/cover/e57cc4daba2a4297a6e785ae0423890b.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/e57cc4daba2a4297a6e785ae0423890b.jpg
 category: 数据库
 tags:
   - Mysql

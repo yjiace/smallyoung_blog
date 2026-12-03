@@ -1,7 +1,7 @@
 ---
 title: API接口实现统一格式返回
 date: 2021-04-23
-cover: //cdn.smallyoung.cn/article/cover/ff2f74ba8d2340b9be43f899ae1bfed6.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/ff2f74ba8d2340b9be43f899ae1bfed6.jpg
 category: 后端开发
 tags:
   - API
@@ -268,13 +268,13 @@ public class ResultController {
 
 ## 三、接口调用
 
-![noReturn](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/1356aa22bff04daa88bf1adcc1c7accc.png!/format/webp)
+![noReturn](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/1356aa22bff04daa88bf1adcc1c7accc.png)
 
-![returnString](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/8e5ae97aa8654718ad1cf0cc9969cdb8.png!/format/webp)
+![returnString](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/8e5ae97aa8654718ad1cf0cc9969cdb8.png)
 
-![returnResult](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/48d5b1f513c948bdacc37f953be6a5f8.png!/format/webp)
+![returnResult](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/48d5b1f513c948bdacc37f953be6a5f8.png)
 
-![returnObject](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/32e73f84a45c4c64b4e44ccefefe4d4d.png!/format/webp)
+![returnObject](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/32e73f84a45c4c64b4e44ccefefe4d4d.png)
 
 ## 四、注意
 
@@ -294,6 +294,6 @@ return Result.success(body);
 * 对`Result`类型的判断，避免重复嵌套
 * 对`String`类型的判断，避免程序 `cannot be cast to java.lang.String` 错误
 
-![cannot be cast to java.lang.String](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/b04898c7c62d46748aab4ba3db091c44.png!/format/webp)
+![cannot be cast to java.lang.String](//cdn.smallyoung.cn/article/60827b9ae4b07ec3ca66d64d/b04898c7c62d46748aab4ba3db091c44.png)
 
 

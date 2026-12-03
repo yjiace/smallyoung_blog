@@ -1,7 +1,7 @@
 ---
 title: Java中整型的缓存机制
 date: 2021-03-03
-cover: //cdn.smallyoung.cn/article/cover/6875eb893747423eb514662de6a4d373.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/6875eb893747423eb514662de6a4d373.jpg
 category: 后端开发
 tags:
   - 缓存
@@ -52,7 +52,7 @@ public void test(){
 
 可能有人会说了，这有什么可疑问的，在Java中，`==`比较的是对象应用，而`equals`比较的是值。所以在进行比较的时候都将返回false。然而结果真的是这样吗？？？
 
-![执行结果](//cdn.smallyoung.cn/article/603f4cffe4b0bf4688e54f1b/fb1926b0f6d346cf83470a8fc6ae5250.png!/format/webp)
+![执行结果](//cdn.smallyoung.cn/article/603f4cffe4b0bf4688e54f1b/fb1926b0f6d346cf83470a8fc6ae5250.png)
 
 是不是很出人意料，这其中就设计到了整型的缓存机制，且听我一一道来。
 

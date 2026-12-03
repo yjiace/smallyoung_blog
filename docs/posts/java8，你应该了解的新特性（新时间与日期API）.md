@@ -1,7 +1,7 @@
 ---
 title: java8，你应该了解的新特性（新时间与日期API）
 date: 2017-09-16
-cover: //cdn.smallyoung.cn/article/cover/5f6a3a6f60c34451b9002906749eabe4.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/5f6a3a6f60c34451b9002906749eabe4.jpg
 category: 后端开发
 tags:
   - Java8

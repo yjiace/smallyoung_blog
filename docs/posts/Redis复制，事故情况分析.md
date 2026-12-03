@@ -1,7 +1,7 @@
 ---
 title: Redis复制，事故情况分析
 date: 2017-09-07
-cover: //cdn.smallyoung.cn/article/cover/f08eb71723ac4fc19f4ad7da9e158192.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/f08eb71723ac4fc19f4ad7da9e158192.jpg
 category: 数据库
 tags:
   - 数据库
@@ -47,23 +47,23 @@ author: smallyoung
 info replication。
 ```
 
-![查看信息](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/7878d1224a0b4aceae7be928492d916c.png!/format/webp)
+![查看信息](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/7878d1224a0b4aceae7be928492d916c.png)
 
 2. 正常情况下，79端口插入数据，其他从库都可以取得数据。
 
-![正常情况](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/1fc1291986124402bdf9a4f0638026ef.png!/format/webp)
+![正常情况](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/1fc1291986124402bdf9a4f0638026ef.png)
 
 3. 主库可以添加、查看。从库只能查看不能添加。
 	
-![添加主库正常从库异常](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/e61b5f5cf1fc48a3ac544a1517d5a05d.png!/format/webp)
+![添加主库正常从库异常](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/e61b5f5cf1fc48a3ac544a1517d5a05d.png)
 
 	（4）主库突然出现事故。
 
-![主库异常](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/3436f14ee35f4923a9ff49c157fdddd4.png!/format/webp)
+![主库异常](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/3436f14ee35f4923a9ff49c157fdddd4.png)
 
 当主库出现事故后，从库原地待命，只能查询数据。
 
-![从库原地待命](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/271e7dd83ab64397959408a5d72dba51.png!/format/webp)
+![从库原地待命](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/271e7dd83ab64397959408a5d72dba51.png)
 
 当主库重新运行时，主从复制恢复正常。
 
@@ -71,7 +71,7 @@ info replication。
 
 当从库重新启动后，如果主从复制没有配置到文件，那么这个从库将成为一台新的独立的redis服务。
 	
-![从库状态](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/5fda8c960aee4f569a520ffb53847f01.png!/format/webp)
+![从库状态](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/5fda8c960aee4f569a520ffb53847f01.png)
 
 6. 上一个Slave可以是下一个slave的Master，Slave同样可以接收其他slaves的连接和同步请求，那么该slave作为了链条中下一个的master,可以有效减轻master写的压力。
 
@@ -84,9 +84,9 @@ info replication。
 SLAVEOF no one
 ```
 
-![事故状态](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/b1f97d1bf1be490b951666ab94d585cb.png!/format/webp)
+![事故状态](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/b1f97d1bf1be490b951666ab94d585cb.png)
 
-![事故后状态](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/f616f82c4aa14332ba9a6595598b61b4.png!/format/webp)
+![事故后状态](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/f616f82c4aa14332ba9a6595598b61b4.png)
 
 ## 六、哨兵模式
 
@@ -102,15 +102,15 @@ SLAVEOF no one
 
 当主库出现事故后，哨兵会检测主库故障，自动进行从库投票，当票数超过设置值是，则会将该库设置为主库。
 
-![出现事故](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/8c90c1f65c9a46c1949759f989e803f1.png!/format/webp)
+![出现事故](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/8c90c1f65c9a46c1949759f989e803f1.png)
 
-![投票](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/7e7e595530f847df9685c924fe5296fe.png!/format/webp)
+![投票](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/7e7e595530f847df9685c924fe5296fe.png)
 	
 ### 3、主库恢复
 
 当主库恢复时，会自动设置为从库。但是这个过程有一定的延迟。
 
-![主库恢复](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/ae5cd61727814742854a48e5f7d7d09b.png!/format/webp)
+![主库恢复](//cdn.smallyoung.cn/article/5fd9afc5e4b0b655d86e8ddd/ae5cd61727814742854a48e5f7d7d09b.png)
 
 **一组sentinel可以同时监控多个Master**
 

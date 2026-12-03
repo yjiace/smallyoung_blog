@@ -1,7 +1,7 @@
 ---
 title: java8，你应该了解的新特性（Stream API篇）
 date: 2017-09-14
-cover: //cdn.smallyoung.cn/article/cover/b3d0e292899540cea53501e5a6adbfae.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/b3d0e292899540cea53501e5a6adbfae.jpg
 category: 后端开发
 tags:
   - Java8

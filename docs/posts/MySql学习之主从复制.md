@@ -1,7 +1,7 @@
 ---
 title: MySql学习之主从复制
 date: 2017-09-04
-cover: //cdn.smallyoung.cn/article/cover/b7ef5293ab3846a4ba9df4cb6cabb6b3.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/b7ef5293ab3846a4ba9df4cb6cabb6b3.jpg
 category: 数据库
 tags:
   - Mysql

@@ -1,7 +1,7 @@
 ---
 title: WebSocket的两种简单实现，Html5与STOMP
 date: 2017-12-18
-cover: //cdn.smallyoung.cn/article/cover/234f2482daf44f39ad731a0c7c975640.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/234f2482daf44f39ad731a0c7c975640.jpg
 category: 前端
 tags:
   - WebSocket

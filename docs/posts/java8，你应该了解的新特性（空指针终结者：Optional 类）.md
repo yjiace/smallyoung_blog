@@ -1,7 +1,7 @@
 ---
 title: java8，你应该了解的新特性（空指针终结者：Optional 类）
 date: 2017-09-16
-cover: //cdn.smallyoung.cn/article/cover/c6d5a398e65144ae996756eb9ea458ab.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/c6d5a398e65144ae996756eb9ea458ab.jpg
 category: 后端开发
 tags:
   - Java8

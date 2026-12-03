@@ -1,7 +1,7 @@
 ---
 title: 快速搭建Docker环境
 date: 2021-08-13
-cover: //cdn.smallyoung.cn/article/cover/0a3803478de5493c8369b5995fae7d34.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/0a3803478de5493c8369b5995fae7d34.jpg
 category: Docker
 tags:
   - Docker
@@ -21,7 +21,7 @@ author: smallyoung
 yum install -y yum-utils device-mapper-persistent-data lvm2
 ```
 
-![安装Docker的依赖库](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/83368ca928c94329b44345c8a8df0999.png!/format/webp)
+![安装Docker的依赖库](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/83368ca928c94329b44345c8a8df0999.png)
 
 ### 2、添加Docker CE的软件源信息
 
@@ -29,7 +29,7 @@ yum install -y yum-utils device-mapper-persistent-data lvm2
 yum-config-manager --add-repo http://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo
 ```
 
-![添加Docker CE的软件源信息](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/86254df58842408097115dab6c16c5da.png!/format/webp)
+![添加Docker CE的软件源信息](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/86254df58842408097115dab6c16c5da.png)
 
 ### 3、安装Docker CE
 
@@ -38,7 +38,7 @@ yum makecache fast
 yum -y install docker-ce
 ```
 
-![安装Docker CE](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/3b0597b6d2b34ec49e6872cb06afd6f0.png!/format/webp)
+![安装Docker CE](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/3b0597b6d2b34ec49e6872cb06afd6f0.png)
 
 ### 4、启动Docker服务并开机自启
 
@@ -55,13 +55,13 @@ systemctl enable docker
 
 首先登录阿里云账号，找到镜像服务
 
-![镜像服务](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/15d3ff62c57c41c589069305621b7dac.png!/format/webp)
+![镜像服务](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/15d3ff62c57c41c589069305621b7dac.png)
 
 ### 2、镜像加速器
 
 选择左侧菜单栏中的`镜像工具`-> `镜像加速器`
 
-![镜像加速器](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/df59a44d2f9e4b97aee3f07d55afe1f9.png!/format/webp)
+![镜像加速器](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/df59a44d2f9e4b97aee3f07d55afe1f9.png)
 
 ### 3、 配置Docker的自定义镜像仓库地址
 
@@ -78,9 +78,9 @@ sudo systemctl daemon-reload
 sudo systemctl restart docker
 ```
 
-![配置命令](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/915303d60c284aab88fba02f43b8aba1.png!/format/webp)
+![配置命令](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/915303d60c284aab88fba02f43b8aba1.png)
 
-![执行配置](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/04b512409b754bbdaf20e6c85ba013d0.png!/format/webp)
+![执行配置](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/04b512409b754bbdaf20e6c85ba013d0.png)
 
 ## 四、使用Docker安装Nginx服务
 
@@ -90,7 +90,7 @@ sudo systemctl restart docker
 docker search nginx
 ```
 
-![Nginx的可用版本](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/67464748b3424d768252768bc8f1ca5b.png!/format/webp)
+![Nginx的可用版本](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/67464748b3424d768252768bc8f1ca5b.png)
 
 ### 2、拉取最新版的Nginx镜像
 
@@ -98,7 +98,7 @@ docker search nginx
 docker pull nginx:latest
 ```
 
-![拉取最新版的Nginx镜像](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/fb4a174f4eb3478e96b74644c605e438.png!/format/webp)
+![拉取最新版的Nginx镜像](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/fb4a174f4eb3478e96b74644c605e438.png)
 
 ### 3、查看本地镜像
 
@@ -106,7 +106,7 @@ docker pull nginx:latest
 docker images
 ```
 
-![查看本地镜像](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/21111dd1f1784009a0f23312c55ffd8b.png!/format/webp)
+![查看本地镜像](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/21111dd1f1784009a0f23312c55ffd8b.png)
 
 ### 4、运行容器
 
@@ -122,13 +122,13 @@ docker run --name nginx-test -p 8080:80 -d nginx
 
 命令输出如下所示：
 
-![运行容器](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/6d62153a46a64eba9b6980d05cb49d66.png!/format/webp)
+![运行容器](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/6d62153a46a64eba9b6980d05cb49d66.png)
 
 ### 5、访问Nginx
 
 在浏览器地址栏输入 `http://<IP>:8080` 访问Nginx服务
 
-![访问Nginx](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/7336458efb62418499e906629191a4e0.png!/format/webp)
+![访问Nginx](//cdn.smallyoung.cn/article/612d8ff5e4b07c4e9d65949d/7336458efb62418499e906629191a4e0.png)
 
 ## 五、问题
 

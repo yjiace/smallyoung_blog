@@ -1,7 +1,7 @@
 ---
 title: Hadoop配置伪分布式模式
 date: 2016-11-21
-cover: //cdn.smallyoung.cn/article/cover/8a9bbdb3f48445299dc7f94b07cea219.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/8a9bbdb3f48445299dc7f94b07cea219.jpg
 category: 后端开发
 tags:
   - Hadoop

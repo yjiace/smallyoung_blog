@@ -1,7 +1,7 @@
 ---
 title: MySql学习之索引优化
 date: 2017-08-28
-cover: //cdn.smallyoung.cn/article/cover/50348c046e0f4d15b00caa7987847c5f.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/50348c046e0f4d15b00caa7987847c5f.jpg
 category: 数据库
 tags:
   - Mysql
@@ -24,7 +24,7 @@ author: smallyoung
 10、少用or，用他来连接时会导致索引失效。
 
 11、案例总结
-![案例总结](//cdn.smallyoung.cn/article/5fd99e7ce4b0b655d86e8dda/ac67598697b44494a495f2b8567d2edd.png!/format/webp)
+![案例总结](//cdn.smallyoung.cn/article/5fd99e7ce4b0b655d86e8dda/ac67598697b44494a495f2b8567d2edd.png)
 
 【优化总结口诀】
 全只匹配我最爱，最左前缀要遵守；

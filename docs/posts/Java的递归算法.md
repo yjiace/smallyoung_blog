@@ -1,7 +1,7 @@
 ---
 title: Java的递归算法
 date: 2016-11-08
-cover: //cdn.smallyoung.cn/article/cover/f37abf09d5764064b68bd357435e75d9.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/f37abf09d5764064b68bd357435e75d9.jpg
 category: 后端开发
 tags:
   - Java

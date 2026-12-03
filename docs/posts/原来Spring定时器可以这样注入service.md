@@ -1,7 +1,7 @@
 ---
 title: 原来Spring定时器可以这样注入service
 date: 2017-01-08
-cover: //cdn.smallyoung.cn/article/cover/5a16823bac954843b78f6b71cd4e27e2.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/5a16823bac954843b78f6b71cd4e27e2.jpg
 category: 后端开发
 tags:
   - Spring

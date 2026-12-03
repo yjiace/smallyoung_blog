@@ -1,7 +1,7 @@
 ---
 title: QRCode二维码生成
 date: 2016-10-29
-cover: //cdn.smallyoung.cn/article/cover/079c2979af374c96b5c0184d39f4f4f3.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/079c2979af374c96b5c0184d39f4f4f3.jpg
 category: 后端开发
 tags:
   - maven

@@ -1,7 +1,7 @@
 ---
 title: Git下载、安装与环境配置
 date: 2020-12-21
-cover: //cdn.smallyoung.cn/article/cover/1ec015a740a54d07a2908e77e89bd413.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/1ec015a740a54d07a2908e77e89bd413.jpg
 category: 其他
 tags:
   - Git
@@ -32,7 +32,7 @@ git config --global user.email ""
 git config --global --list
 ```
 
-![查看](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/0088eb31d16a4689b1216819cdcf11d0.png!/format/webp)
+![查看](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/0088eb31d16a4689b1216819cdcf11d0.png)
 
 ### 3、生成ssh
 
@@ -40,19 +40,19 @@ git config --global --list
 ssh-keygen -t rsa
 ```
 
-![生成ssh](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/a31d796575aa4d7a8843ceb7cf7e6262.png!/format/webp)
+![生成ssh](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/a31d796575aa4d7a8843ceb7cf7e6262.png)
 
 ### 4、阿里云code配置ssh
 
 1. 进入设置–>SSH公钥，点击右上角添加，
 
-![生成ssh](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/a31d796575aa4d7a8843ceb7cf7e6262.png!/format/webp)
+![生成ssh](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/a31d796575aa4d7a8843ceb7cf7e6262.png)
 
 2. 将公钥（ id_rsa.pub）文件中内容复制粘贴到key中，然后点击Ass SSH key就好啦
 
-![粘贴公钥](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/c5ea2c5778c1409b947b5b7681ca5ca7.png!/format/webp)
+![粘贴公钥](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/c5ea2c5778c1409b947b5b7681ca5ca7.png)
 
-![公钥列表](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/98b0bda09e4d45749a02a6998c9e89a9.png!/format/webp)
+![公钥列表](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/98b0bda09e4d45749a02a6998c9e89a9.png)
 
 ### 5、验证
 
@@ -60,4 +60,4 @@ ssh-keygen -t rsa
 ssh -T git@code.aliyun.com
 ```
 
-![验证](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/3c720945d0f74d0c8b48b25dc969698e.png!/format/webp)
+![验证](//cdn.smallyoung.cn/article/5f2279e442210bb9bc883c09/3c720945d0f74d0c8b48b25dc969698e.png)

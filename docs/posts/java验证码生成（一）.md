@@ -1,7 +1,7 @@
 ---
 title: java验证码生成（一）
 date: 2016-10-31
-cover: //cdn.smallyoung.cn/article/cover/66f756bc220340d5aabc5799c940ed6d.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/66f756bc220340d5aabc5799c940ed6d.jpg
 category: 后端开发
 tags:
   - Java

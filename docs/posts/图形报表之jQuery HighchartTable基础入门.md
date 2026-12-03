@@ -1,7 +1,7 @@
 ---
 title: 图形报表之jQuery HighchartTable基础入门
 date: 2016-11-02
-cover: //cdn.smallyoung.cn/article/cover/d25676f7ca2e44ca83b116f4945f95cc.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/d25676f7ca2e44ca83b116f4945f95cc.jpg
 category: 前端
 tags:
   - Jquery

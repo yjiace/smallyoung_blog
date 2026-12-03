@@ -1,7 +1,7 @@
 ---
 title: java8，你应该了解的新特性（Lambda篇）
 date: 2017-09-13
-cover: //cdn.smallyoung.cn/article/cover/0ec539f4e3864808b63215209b3310ad.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/0ec539f4e3864808b63215209b3310ad.jpg
 category: 后端开发
 tags:
   - Java8

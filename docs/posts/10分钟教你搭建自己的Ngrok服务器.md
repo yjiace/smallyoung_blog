@@ -1,7 +1,7 @@
 ---
 title: 10分钟教你搭建自己的Ngrok服务器
 date: 2018-02-23
-cover: //cdn.smallyoung.cn/article/cover/0803950bf1dd4d28a66050d0a4b8701f.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/0803950bf1dd4d28a66050d0a4b8701f.jpg
 category: 其他
 tags:
   - ngrok
@@ -36,10 +36,10 @@ Golang，Go语言支持，因为Ngrok是基于Go语言编写的
 git clone https://github.com/tutumcloud/ngrok.git ngrok
 ```
 
-![git 下载](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/792151a9f2534347ab00eb14ea2f2ae7.png!/format/webp)
+![git 下载](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/792151a9f2534347ab00eb14ea2f2ae7.png)
 
 下载下来的目录结构
-![目录结构](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/ca2cb2cd68414561b10ef957ddfdff40.png!/format/webp)
+![目录结构](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/ca2cb2cd68414561b10ef957ddfdff40.png)
 
 ## 四、生成自签名证书
 
@@ -63,7 +63,7 @@ openssl req -new -key server.key -subj "/CN=$NGROK_DOMAIN" -out server.csr
 openssl x509 -req -in server.csr -CA base.pem -CAkey base.key -CAcreateserial -days 10000 -out server.crt
 ```
 
-![生成证书](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/d2389e0a23c34a89b46c17a38f257823.png!/format/webp)
+![生成证书](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/d2389e0a23c34a89b46c17a38f257823.png)
 执行完成后需要替换证书
 
 ``` bash
@@ -76,10 +76,10 @@ cp base.pem assets/client/tls/ngrokroot.crt
 make release-server release-client
 ```
 
-![编译](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/e5fc5353b62444e7a4abfd3b0901284b.png!/format/webp)
+![编译](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/e5fc5353b62444e7a4abfd3b0901284b.png)
 
 编译成功后会在bin目录下找到ngrokd和ngrok这两个文件。其中ngrokd 就是服务端程序了。
-![编译后服务端的执行程序](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/fb6e1e0f7a83493dac89fb71708d5997.png!/format/webp)
+![编译后服务端的执行程序](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/fb6e1e0f7a83493dac89fb71708d5997.png)
 
 ## 六、启动服务端
 
@@ -127,7 +127,7 @@ ngrok -config=ngrok.cfg -log=ngrok.log -subdomain=yjc 8080
 其中，-config指向配置文件，-log存放日志文件位置，-subdomain为自定义的域名前缀。8080为端口号。
 
 （3）启动，点击启动脚本startup.bat完成启动。
-![启动](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/34938e35e6f240829d005949e2fea6f8.png!/format/webp)
+![启动](//cdn.smallyoung.cn/article/5fda948be4b0b655d86e8de7/34938e35e6f240829d005949e2fea6f8.png)
 
 ## 九、设置为系统程序，并后台运行。
 

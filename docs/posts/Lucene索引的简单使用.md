@@ -1,7 +1,7 @@
 ---
 title: Lucene索引的简单使用
 date: 2016-11-03
-cover: //cdn.smallyoung.cn/article/cover/9bb8019ddf5a432893cd5f01a2c924ce.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/9bb8019ddf5a432893cd5f01a2c924ce.jpg
 category: 后端开发
 tags:
   - Java

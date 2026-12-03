@@ -1,7 +1,7 @@
 ---
 title: java发送Email邮件
 date: 2016-11-01
-cover: //cdn.smallyoung.cn/article/cover/adf0e496671e4cd187efe33c9f05268e.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/adf0e496671e4cd187efe33c9f05268e.jpg
 category: 后端开发
 tags:
   - Eamil

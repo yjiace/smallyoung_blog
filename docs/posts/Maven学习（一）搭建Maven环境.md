@@ -1,7 +1,7 @@
 ---
 title: Maven学习（一）搭建Maven环境
 date: 2016-10-28
-cover: //cdn.smallyoung.cn/article/cover/36adde97637449f4a7231f3b13056740.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/36adde97637449f4a7231f3b13056740.jpg
 category: 后端开发
 tags:
   - maven

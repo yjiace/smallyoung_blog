@@ -1,7 +1,7 @@
 ---
 title: Redis学习之redis.conf 配置项说明
 date: 2017-08-08
-cover: //cdn.smallyoung.cn/article/cover/87b97353b7b742c1a54a80cc7e26b6a8.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/87b97353b7b742c1a54a80cc7e26b6a8.jpg
 category: 数据库
 tags:
   - 数据库

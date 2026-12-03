@@ -1,7 +1,7 @@
 ---
 title: java简单的抽奖算法，抽奖Demo
 date: 2019-03-30
-cover: //cdn.smallyoung.cn/article/cover/841fb182e0174e6dae91e18cfce990f4.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/841fb182e0174e6dae91e18cfce990f4.jpg
 category: 后端开发
 tags:
   - 抽奖算法

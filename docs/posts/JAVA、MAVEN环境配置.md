@@ -1,7 +1,7 @@
 ---
 title: JAVA、MAVEN环境配置
 date: 2021-02-08
-cover: //cdn.smallyoung.cn/article/cover/8aa5b477bb53404d95c1349302545025.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/8aa5b477bb53404d95c1349302545025.jpg
 category: 后端开发
 tags:
   - Java

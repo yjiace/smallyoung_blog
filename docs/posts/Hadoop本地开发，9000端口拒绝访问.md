@@ -1,7 +1,7 @@
 ---
 title: Hadoop本地开发，9000端口拒绝访问
 date: 2016-12-22
-cover: //cdn.smallyoung.cn/article/cover/5061119fe99d4419a4d06c1fb3be3a76.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/5061119fe99d4419a4d06c1fb3be3a76.jpg
 category: 后端开发
 tags:
   - Hadoop

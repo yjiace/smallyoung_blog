@@ -1,7 +1,7 @@
 ---
 title: 安装 SQL智能优化与改写工具--小米SOAR
 date: 2019-03-30
-cover: //cdn.smallyoung.cn/article/cover/f3f5535646c845c2884c9c014f7d8ab2.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/f3f5535646c845c2884c9c014f7d8ab2.jpg
 category: 数据库
 tags:
   - SOAR
@@ -16,9 +16,9 @@ author: smallyoung
 
 SOAR 主要由语法解析器、集成环境、优化建议、重写逻辑、工具集五大模块组成，相比业内其他优秀产品有自己的优势。
 
-![SOAR](//cdn.smallyoung.cn/article/5fdabd56e4b0b655d86e8de9/957da27cd3944977955c20e508014c38.jpg!/format/webp)
+![SOAR](//cdn.smallyoung.cn/article/5fdabd56e4b0b655d86e8de9/957da27cd3944977955c20e508014c38.jpg)
 
-![SOAR对数据库的支持](//cdn.smallyoung.cn/article/5fdabd56e4b0b655d86e8de9/397f0fec30434d118cfd1c1cc1bb09b4.jpg!/format/webp)
+![SOAR对数据库的支持](//cdn.smallyoung.cn/article/5fdabd56e4b0b655d86e8de9/397f0fec30434d118cfd1c1cc1bb09b4.jpg)
 功能特性：
 
 1. 跨平台支持（支持 Linux、Mac 环境，Windows 环境理论上也支持，不过未全面测试）
@@ -62,7 +62,7 @@ chmod a+x soar
 
 控制台进入创建的文件夹（也可配置到环境变量中），输入命令：windows：soar -query "select * from t_parent"；Linux：./soar -query "select * from t_parent"（需要根据实际情况修改sql）
 
-![sql分析](//cdn.smallyoung.cn/article/5fdabd56e4b0b655d86e8de9/b2b7ee37587041e7b5a372f6e5a056e0.png!/format/webp)
+![sql分析](//cdn.smallyoung.cn/article/5fdabd56e4b0b655d86e8de9/b2b7ee37587041e7b5a372f6e5a056e0.png)
 
 ## 六、使用扩展
 

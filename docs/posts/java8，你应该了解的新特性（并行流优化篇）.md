@@ -1,7 +1,7 @@
 ---
 title: java8，你应该了解的新特性（并行流优化篇）
 date: 2017-09-15
-cover: //cdn.smallyoung.cn/article/cover/86b913eaa6094c62bc807bf42ebdc11e.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/86b913eaa6094c62bc807bf42ebdc11e.jpg
 category: 后端开发
 tags:
   - Java8

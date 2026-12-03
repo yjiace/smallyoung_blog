@@ -1,7 +1,7 @@
 ---
 title: Hadoop启动停止的三种方式
 date: 2016-12-06
-cover: //cdn.smallyoung.cn/article/cover/cb4bc3f5609a4df28b78e6166aca29f5.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/cb4bc3f5609a4df28b78e6166aca29f5.jpg
 category: 后端开发
 tags:
   - Hadoop

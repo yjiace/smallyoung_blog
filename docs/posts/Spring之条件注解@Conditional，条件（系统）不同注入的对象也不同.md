@@ -1,7 +1,7 @@
 ---
 title: Spring之条件注解@Conditional，条件（系统）不同注入的对象也不同
 date: 2017-12-14
-cover: //cdn.smallyoung.cn/article/cover/8792e89bdd904bc9bbdce5ea487a31a7.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/8792e89bdd904bc9bbdce5ea487a31a7.jpg
 category: 后端开发
 tags:
   - Spring

@@ -1,7 +1,7 @@
 ---
 title: Mysql学习之索引介绍及其原理
 date: 2017-08-25
-cover: //cdn.smallyoung.cn/article/cover/05bbafee33444cd5b8c8a348c78fc086.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/05bbafee33444cd5b8c8a348c78fc086.jpg
 category: 数据库
 tags:
   - Mysql

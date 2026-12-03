@@ -1,7 +1,7 @@
 ---
 title: 阿里云OSS，搭建自己的云储存
 date: 2017-01-09
-cover: //cdn.smallyoung.cn/article/cover/644d592605e6422aa1f604c07b398a23.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/644d592605e6422aa1f604c07b398a23.jpg
 category: 其他
 tags:
   - 阿里云

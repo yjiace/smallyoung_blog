@@ -1,7 +1,7 @@
 ---
 title: JAVA实时监控目录下文件的变化
 date: 2017-12-16
-cover: //cdn.smallyoung.cn/article/cover/e4289364bd084bc49cd2a54aa6e21624.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/e4289364bd084bc49cd2a54aa6e21624.jpg
 category: 后端开发
 tags:
   - Java

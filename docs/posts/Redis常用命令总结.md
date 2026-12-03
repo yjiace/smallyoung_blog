@@ -1,7 +1,7 @@
 ---
 title: Redis常用命令总结
 date: 2017-09-05
-cover: //cdn.smallyoung.cn/article/cover/e1d4da4764ce4e3495931d067fca102c.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/e1d4da4764ce4e3495931d067fca102c.jpg
 category: 数据库
 tags:
   - 数据库
@@ -19,7 +19,7 @@ author: smallyoung
 ps -ef|grep redis
 ```
 
-![是否启动](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/ac4d798b0bbd482f93906d8fa509b16a.png!/format/webp)
+![是否启动](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/ac4d798b0bbd482f93906d8fa509b16a.png)
 
 ### 2、启动Redis
 
@@ -37,7 +37,7 @@ redis-cli -p 6379
 
 发送ping，如果连接正常就返回一个 PONG ，否则返回一个连接错误。
 
-![4、测试](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/1309254243b0436ea36eef98068b43e9.png!/format/webp)
+![4、测试](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/1309254243b0436ea36eef98068b43e9.png)
 
 ## 二、字符串(String)操作
 
@@ -53,15 +53,15 @@ redis-cli -p 6379
 	
 1. lpush/rpush/lrange；添加、获取；
 
-![lpush/rpush/lrange](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/42f175c8a324467dbd5274fe2c11ecd0.png!/format/webp)
+![lpush/rpush/lrange](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/42f175c8a324467dbd5274fe2c11ecd0.png)
 	
 2. lpop/rpop：左/右移除一个；
 
-![lpop/rpop](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/f09f485be0c04f83a71b5bb58b77ca08.png!/format/webp)
+![lpop/rpop](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/f09f485be0c04f83a71b5bb58b77ca08.png)
 
 3. lindex，按照索引下标获得元素(从上到下)；
 
-![lindex](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/edf19c88b1e14f54b80ffbf2d96b170c.png!/format/webp)
+![lindex](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/edf19c88b1e14f54b80ffbf2d96b170c.png)
 	
 4. llen：长度；
 	
@@ -69,11 +69,11 @@ redis-cli -p 6379
 	
 6. ltrim key 开始index 结束index，截取指定范围的值后再赋值给key；
 	
-![这里写图片描述](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/637d0b83546b4d7d88e6aa5975be0d14.png!/format/webp)
+![这里写图片描述](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/637d0b83546b4d7d88e6aa5975be0d14.png)
 	
 7. rpoplpush 源列表 目的列表，将源列表的最后一个移动到目的列表的第一个。
 
-![rpoplpush](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/d82e0290c17f4a97a71127634cf9adc3.png!/format/webp)
+![rpoplpush](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/d82e0290c17f4a97a71127634cf9adc3.png)
 	
 8. lset key index value：给key中下标是index的赋值为value。
 	
@@ -89,7 +89,7 @@ redis-cli -p 6379
 6. smove key1 key2 在key1里某个值：将key1里的某个值赋给key2；
 7. sdiff/sinter/sunion：差集（在第一个set里面而不在后面任何一个set里面的项）、交集、并集；
 
-![Set](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/55459165e69149c1a9604c77d426d3d6.png!/format/webp)
+![Set](//cdn.smallyoung.cn/article/5fd9a76ce4b0b655d86e8ddc/55459165e69149c1a9604c77d426d3d6.png)
 
 ## 五、哈希(Hash)操作
 

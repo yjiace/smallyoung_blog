@@ -1,7 +1,7 @@
 ---
 title: Ubuntu更改数据源
 date: 2016-11-17
-cover: //cdn.smallyoung.cn/article/cover/f5b55c6d9dcc477a8e4d146c770be57f.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/f5b55c6d9dcc477a8e4d146c770be57f.jpg
 category: 其他
 tags:
   - Ubuntu

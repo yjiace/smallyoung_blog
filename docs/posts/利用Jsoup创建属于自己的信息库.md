@@ -1,7 +1,7 @@
 ---
 title: 利用Jsoup创建属于自己的信息库
 date: 2017-01-13
-cover: //cdn.smallyoung.cn/article/cover/aa5fdeddc81d4303b2440351d567b2fa.jpg!/format/webp
+cover: //cdn.smallyoung.cn/article/cover/aa5fdeddc81d4303b2440351d567b2fa.jpg
 category: 后端开发
 tags:
   - Jsoup
