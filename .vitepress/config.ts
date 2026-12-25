@@ -233,6 +233,12 @@ export default withMermaid(defineConfig({
   // 清理 URL
   cleanUrls: true,
 
+  // 路由重写：将 Markdown 路径中除 .md 后缀外的英文句点替换为连字符，避免 EdgeOne Pages 对含点号 cleanUrl 返回 404
+  rewrites(id) {
+    if (!id.endsWith('.md')) return id
+    return id.slice(0, -3).replace(/\./g, '-') + '.md'
+  },
+
   // Vite 配置
   vite: {
     ssr: {

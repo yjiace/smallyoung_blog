@@ -86,12 +86,12 @@ function generateDocId(filePath, baseDir) {
 }
 
 /**
- * 生成文档 URL
+ * 生成文档 URL（与 .vitepress/config.ts 中的 rewrites 规则保持一致）
  */
 function generateDocUrl(filePath, baseDir) {
   const relativePath = path.relative(baseDir, filePath)
   const normalizedPath = relativePath.replace(/\\/g, '/')
-  const urlPath = normalizedPath.replace(/\.md$/, '')
+  const urlPath = normalizedPath.replace(/\.md$/, '').replace(/\./g, '-')
   return `/docs/${urlPath}`
 }
 
