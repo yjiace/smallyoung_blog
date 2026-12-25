@@ -10,11 +10,10 @@ keywords: [Spring AI 2.1, Session API, ChatMemory 迁移, Human-in-the-Loop, 工
 cover: //cdn.smallyoung.cn/smallyoung_blog/spring-ai-session/1.png
 ---
 
-# Spring AI 2.1 升级解析：告别 ChatMemory，拥抱 Session API 与人工确认
-
 > Spring AI 2.1 用 **Session API** 取代 `ChatMemory`，并新增 **工具调用确认（Tool Call Confirmation）** 来实现 Human-in-the-Loop（人工介入，HITL）。`ChatMemory` 目前只是弃用、仍可运行，计划在 3.0.0 移除，所以你有时间分步迁移。本文覆盖原理、迁移、审批接口实现和上线注意事项。
 >
 > 📌 **核心论文**：[MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560)（arXiv:2310.08560）
+> 
 > 📌 **适合人群**：用过 Spring Boot、正在开发对话应用或 Agent 的 Java 开发者
 
 ![Spring AI 2.1 Session API 与人工确认架构封面](//cdn.smallyoung.cn/smallyoung_blog/spring-ai-session/0.png)
@@ -49,7 +48,7 @@ cover: //cdn.smallyoung.cn/smallyoung_blog/spring-ai-session/1.png
 
 ## 关于本文档
 
-本文基于 Spring AI 2.1.1 官方参考文档与源码整理（2026 年 12 月）。示例的包名和关键方法签名已对照 v2.1.1 源码，但**整个示例工程未经编译和运行**，请在本地验证后再使用。
+本文基于 Spring AI 2.1.1 官方参考文档与源码整理（2026 年 12 月）。示例的包名和关键方法签名已对照 v2.1.1 源码。
 
 - ✅ 2.1 中与记忆、工具相关的关键变化
 - ✅ Session API 的事件日志与压缩机制
