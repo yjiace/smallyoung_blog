@@ -26,7 +26,7 @@
       <!-- 作者和日期 -->
       <div class="mt-2 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
         <span class="flex items-center gap-1">
-          <span class="material-symbols-outlined text-sm">person</span>
+          <AppIcon name="person" class="text-sm" />
           {{ doc.author }}
         </span>
         <span>{{ formatDate(doc.date) }}</span>
@@ -75,10 +75,10 @@ function getTagClass(index: number) {
 
 function getCoverUrl() {
   const defaultImages: Record<string, string> = {
-    '前端开发': 'https://lh3.googleusercontent.com/aida-public/AB6AXuBRSEXY--Hk7J2XlV4dBEpAfn3UCQekdd7xQnNeo1SR7BAjxEAfmxNCZjLrFm9usH_TVvDtKze4AqbOa2Q3-LFxAn6jvdWGuK5R8yRNiVJWev8Zxb1aUUTKQJ-uypQFJccGHKuOuIJnDkNLO24BAHBa_y2cy9qosL2TZMQBjSLqP5tRnY_gPc25WzhB3U7YXQWDOdHF5VBd4DqyQ0bQHysZHY2urj8Sie_2YuBaJEumg5yWzMdsebnYoDbSeIzCr2PMKJb5M7_f0HI',
-    '后端开发': 'https://lh3.googleusercontent.com/aida-public/AB6AXuCuV5CHD57Gp-9tG4WyPkAqbzMojatT8xDnCH0CzK9-RvdCWvdRx9yYqaAsywJPCd8IrR4uw-maRQVxk84ARzW9Z-P5VJnG1PvuvYPoM9fHSc3s04KX60rzwUpc1RWxpCqd576F7ERUD7ca87MM040jGmabXZxaUhj1hNjNXUo8-yE6JCAI0IDlVHqT4yvha5ZV62kq9cAK8iHsc5l8iYtahOHouhdNxB59WqKC764rvABRd0rRna7G6HOuzVsD0MZcILyW4232T9E',
-    '人工智能': 'https://lh3.googleusercontent.com/aida-public/AB6AXuD4TnhrrWQ7z6SsV70vOVYk_5yS5jilZ2whlhXilx7Hy1ayM2q4kfpZo4EEMY3tqg8CtblKO11cFZzZn1jb665W-mbmZtq2Jjtd4xV5nD2xfrB3fb0yu91X0oJvpn42ylUiCsPaQKL-a6RJtm1E71TbjZThPsZUuXtjslfo6Pue-6KlMIwOlwqh0SEz8fKb7Y1SGQa2wM8TBXxlioQivFa_ZzJKVzysSE2SZ7wErGEfFnM_ZynLVbkPdSXBa6DSm5n6iMZBdbI8Q5c',
-    '计算机基础': 'https://lh3.googleusercontent.com/aida-public/AB6AXuDEJaobfqb5gaGY-IQoPHdWPKbdn9bgaf5CCROx3s5yyieX9xXdqZ4FKmCHxRavtW6n6ls03RQyVQ9B-4KlYilRzLHGJ8l66c4r8aJq_jOzN2PDsX804ElcCKYsEu40X2t-A1E0Uf-4kzC0AD90nvtYjYoc44rkvTJgp8GroC9DgCe6K0MHakJMRo2UorJWEc2RqCXRRORGevMVtgc0QXyg0BWjvv6dia31dPTUm9TPEidpFiN1xxjcL3_mMdckcDbvImGNMaFWgEw',
+    '前端开发': '/images/covers/frontend.svg',
+    '后端开发': '/images/covers/backend.svg',
+    '人工智能': '/images/covers/ai.svg',
+    '计算机基础': '/images/covers/cs-basics.svg',
   }
   const firstCategory = props.doc.categories && props.doc.categories.length > 0 ? props.doc.categories[0] : ''
   return props.doc.cover || defaultImages[firstCategory] || defaultImages['计算机基础']

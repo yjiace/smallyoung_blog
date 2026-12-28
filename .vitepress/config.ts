@@ -49,21 +49,6 @@ export default withMermaid(defineConfig({
     ['link', { rel: 'icon', type: 'image/png', href: '/logo.png' }],
     ['link', { rel: 'apple-touch-icon', href: '/logo.png' }],
 
-    // ========== 外部资源 ==========
-    // Google Fonts - Preconnect
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
-    // Google Fonts - Inter
-    ['link', {
-      rel: 'stylesheet',
-      href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap'
-    }],
-    // Material Symbols Outlined
-    ['link', {
-      rel: 'stylesheet',
-      href: 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined'
-    }],
-
     // ========== 百度统计 ==========
     [
       'script',
@@ -72,6 +57,7 @@ export default withMermaid(defineConfig({
       var _hmt = _hmt || [];
       (function() {
         var hm = document.createElement("script");
+        hm.async = true;
         hm.src = "https://hm.baidu.com/hm.js?6cd88d7023984eb080797844c918ad33";
         var s = document.getElementsByTagName("script")[0]; 
         s.parentNode.insertBefore(hm, s);

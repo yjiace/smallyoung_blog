@@ -65,7 +65,7 @@
         class="absolute bottom-6 left-1/2 -translate-x-1/2 animate-bounce opacity-40 cursor-pointer hover:opacity-100 transition-opacity"
         @click="scrollToNode(1)"
       >
-        <span class="material-symbols-outlined text-2xl lg:text-3xl">expand_more</span>
+        <AppIcon name="expand_more" class="text-2xl lg:text-3xl" />
       </div>
     </section>
 
@@ -157,7 +157,7 @@
             @click="closeQRCode"
             class="absolute top-4 right-4 text-text-light/40 dark:text-text-dark/40 hover:text-primary transition-colors z-10"
           >
-            <span class="material-symbols-outlined">close</span>
+            <AppIcon name="close" />
           </button>
           
           <div class="space-y-6 text-center">

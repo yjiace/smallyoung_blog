@@ -33,12 +33,12 @@
                   <button @click="currentPage = 1" :disabled="currentPage === 1"
                     class="hidden sm:flex px-2.5 py-1.5 rounded-lg border border-border-light dark:border-border-dark hover:bg-gray-100 dark:hover:bg-gray-800 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
                     title="首页">
-                    <span class="material-symbols-outlined text-[18px]">first_page</span>
+                    <AppIcon name="first_page" class="text-[18px]" />
                   </button>
                   <button @click="currentPage--" :disabled="currentPage === 1"
                     class="px-2.5 py-1.5 rounded-lg border border-border-light dark:border-border-dark hover:bg-gray-100 dark:hover:bg-gray-800 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
                     title="上一页">
-                    <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+                    <AppIcon name="chevron_left" class="text-[18px]" />
                   </button>
 
                   <div class="flex items-center gap-1 mx-1">
@@ -59,12 +59,12 @@
                   <button @click="currentPage++" :disabled="currentPage === totalPages"
                     class="px-2.5 py-1.5 rounded-lg border border-border-light dark:border-border-dark hover:bg-gray-100 dark:hover:bg-gray-800 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
                     title="下一页">
-                    <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+                    <AppIcon name="chevron_right" class="text-[18px]" />
                   </button>
                   <button @click="currentPage = totalPages" :disabled="currentPage === totalPages"
                     class="hidden sm:flex px-2.5 py-1.5 rounded-lg border border-border-light dark:border-border-dark hover:bg-gray-100 dark:hover:bg-gray-800 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
                     title="末页">
-                    <span class="material-symbols-outlined text-[18px]">last_page</span>
+                    <AppIcon name="last_page" class="text-[18px]" />
                   </button>
                 </div>
 

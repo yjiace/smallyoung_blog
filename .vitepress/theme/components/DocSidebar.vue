@@ -6,9 +6,7 @@
         @click="toggleSection(section.text)"
       >
         <span class="section-title">{{ section.text }}</span>
-        <span class="material-symbols-outlined expand-icon" :class="{ 'is-collapsed': collapsedSections.has(section.text) }">
-          expand_more
-        </span>
+        <AppIcon name="expand_more" class="expand-icon" :class="{ 'is-collapsed': collapsedSections.has(section.text) }" />
       </div>
       
       <transition name="expand">

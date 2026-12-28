@@ -24,6 +24,7 @@ import ImageViewer from './components/ImageViewer.vue'
 
 // 交互组件
 import MindMapFloat from './components/MindMapFloat.vue'
+import AppIcon from './components/AppIcon.vue'
 
 import DocSidebar from './components/DocSidebar.vue'
 
@@ -54,5 +55,6 @@ export default {
 
     // 注册交互组件
     app.component('MindMapFloat', MindMapFloat)
+    app.component('AppIcon', AppIcon)
   }
 } satisfies Theme

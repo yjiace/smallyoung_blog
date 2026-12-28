@@ -22,11 +22,11 @@
             
             <div class="flex items-center gap-6 text-sm text-text-light/60 dark:text-text-dark/60 border-t border-border-light dark:border-border-dark pt-6">
               <span class="flex items-center gap-2">
-                <span class="material-symbols-outlined text-base">person</span>
+                <AppIcon name="person" class="text-base" />
                 {{ doc?.author }}
               </span>
               <span class="flex items-center gap-2">
-                <span class="material-symbols-outlined text-base">calendar_today</span>
+                <AppIcon name="calendar_today" class="text-base" />
                 {{ formatDate(doc?.date) }}
               </span>
             </div>
@@ -65,9 +65,7 @@
                       @click="toggleSection(item.slug)"
                       class="w-4 h-4 flex items-center justify-center rounded hover:bg-primary/10 text-text-light/40 hover:text-primary transition-colors"
                     >
-                      <span class="material-symbols-outlined text-[14px] transition-transform duration-200" :class="{ 'rotate-90': expandedSections.has(item.slug) }">
-                        chevron_right
-                      </span>
+                      <AppIcon name="chevron_right" class="text-[14px] transition-transform duration-200" :class="{ 'rotate-90': expandedSections.has(item.slug) }" />
                     </button>
                     <div v-else-if="item.level > 2" class="w-1 h-1 rounded-full bg-border-light dark:bg-border-dark ml-1.5 mr-1.5 opacity-50"></div>
                     
@@ -105,7 +103,7 @@
           <div class="p-6 border-b border-border-light/50 dark:border-border-dark/50 flex items-center justify-between">
             <h3 class="text-lg font-bold">文章目录</h3>
             <button @click="isMobileTocOpen = false" class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800">
-              <span class="material-symbols-outlined">close</span>
+              <AppIcon name="close" />
             </button>
           </div>
           <nav class="toc-mobile flex-1 overflow-y-auto p-6 custom-scrollbar">
@@ -141,7 +139,7 @@
           class="flex items-center justify-center w-11 h-11 lg:w-12 lg:h-12 rounded-full bg-primary text-white shadow-lg hover:scale-110 hover:shadow-primary/30 transition-all duration-300 active:scale-95"
           :title="isCurrentTocVisible ? '隐藏目录' : '显示目录'"
         >
-          <span class="material-symbols-outlined text-[20px]">{{ isCurrentTocVisible ? 'menu_open' : 'toc' }}</span>
+          <AppIcon :name="isCurrentTocVisible ? 'menu_open' : 'toc'" class="text-[20px]" />
         </button>
 
         <!-- 给 Markdown 内容区内部的 MindMap 组件准备传送门目的地 -->
@@ -160,7 +158,7 @@
             class="flex items-center justify-center w-11 h-11 lg:w-12 lg:h-12 rounded-full bg-white dark:bg-slate-800 text-primary border border-border-light dark:border-border-dark shadow-lg hover:scale-110 hover:border-primary/50 transition-all duration-300 active:scale-95"
             title="回到顶部"
           >
-            <span class="material-symbols-outlined text-[20px]">arrow_upward</span>
+            <AppIcon name="arrow_upward" class="text-[20px]" />
           </button>
         </Transition>
       </div>

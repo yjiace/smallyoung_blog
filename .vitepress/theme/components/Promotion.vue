@@ -34,7 +34,7 @@
           <div class="absolute -inset-6 bg-primary/20 rounded-[2rem] blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
           <div class="relative bg-white dark:bg-slate-800 p-3 rounded-2xl shadow-2xl border border-white/20 dark:border-white/10 overflow-hidden transform group-hover:scale-105 transition-transform duration-500">
             <img 
-              src="https://www.smallyoung.cn/images/wechat.jpg" 
+              src="/images/wechat.jpg" 
               alt="小杨技术笔记" 
               class="w-32 h-32 lg:w-40 lg:h-40 rounded-xl"
             />

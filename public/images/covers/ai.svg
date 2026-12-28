@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg-ai" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <radialGradient id="glow-ai" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-ai)"/>
+  <rect width="800" height="450" fill="url(#glow-ai)"/>
+  <!-- Neural network connections -->
+  <g stroke="#c4b5fd" stroke-opacity="0.35" stroke-width="2">
+    <line x1="250" y1="150" x2="400" y2="120"/>
+    <line x1="250" y1="150" x2="400" y2="215"/>
+    <line x1="250" y1="280" x2="400" y2="215"/>
+    <line x1="250" y1="280" x2="400" y2="310"/>
+    <line x1="400" y1="120" x2="550" y2="165"/>
+    <line x1="400" y1="215" x2="550" y2="165"/>
+    <line x1="400" y1="215" x2="550" y2="270"/>
+    <line x1="400" y1="310" x2="550" y2="270"/>
+  </g>
+  <!-- Neural nodes -->
+  <g stroke="#e9d5ff" stroke-width="3">
+    <circle cx="250" cy="150" r="14" fill="#6366f1"/>
+    <circle cx="250" cy="280" r="14" fill="#6366f1"/>
+    <circle cx="400" cy="120" r="16" fill="#8b5cf6"/>
+    <circle cx="400" cy="215" r="22" fill="#a855f7"/>
+    <circle cx="400" cy="310" r="16" fill="#8b5cf6"/>
+    <circle cx="550" cy="165" r="15" fill="#38bdf8"/>
+    <circle cx="550" cy="270" r="15" fill="#38bdf8"/>
+  </g>
+  <text x="400" y="388" text-anchor="middle" fill="#f3e8ff" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" letter-spacing="4">AI · 人工智能</text>
+</svg>

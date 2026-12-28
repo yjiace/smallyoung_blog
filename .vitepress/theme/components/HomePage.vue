@@ -46,14 +46,14 @@
             href="/docs"
             class="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-primary text-white font-semibold hover:bg-primary/90 hover:-translate-y-0.5 transition-all shadow-lg shadow-primary/30"
           >
-            <span class="material-symbols-outlined text-xl">description</span>
+            <AppIcon name="description" class="text-xl" />
             浏览技术文档
           </a>
           <a
             href="/apps"
             class="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark font-semibold hover:border-primary hover:-translate-y-0.5 transition-all"
           >
-            <span class="material-symbols-outlined text-xl">link</span>
+            <AppIcon name="link" class="text-xl" />
             应用
           </a>
         </div>
@@ -252,7 +252,7 @@
           </div>
           <a href="/docs" class="group inline-flex items-center gap-1.5 text-text-light/60 dark:text-text-dark/60 hover:text-primary dark:hover:text-primary text-sm font-bold transition-all duration-300">
             查看全部
-            <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform duration-300">arrow_forward</span>
+            <AppIcon name="arrow_forward" class="text-sm group-hover:translate-x-1 transition-transform duration-300" />
           </a>
         </div>
 

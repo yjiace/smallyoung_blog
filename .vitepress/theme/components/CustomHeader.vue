@@ -12,7 +12,7 @@
       <!-- 中间搜索区域 -->
       <div class="header-center">
         <div class="search-box-wrapper" @click="openSearch">
-          <span class="material-symbols-outlined search-icon text-[18px]">search</span>
+          <AppIcon name="search" class="search-icon text-[18px]" />
           <input
             ref="searchInput"
             v-model="searchQuery"
@@ -45,9 +45,7 @@
             :aria-label="isDark ? '切换到浅色模式' : '切换到深色模式'"
           >
             <div class="switch-handle shadow-sm">
-              <span class="material-symbols-outlined">
-                {{ isDark ? 'dark_mode' : 'light_mode' }}
-              </span>
+              <AppIcon :name="isDark ? 'dark_mode' : 'light_mode'" />
             </div>
           </button>
         </div>
@@ -59,9 +57,7 @@
           :aria-expanded="isMobileMenuOpen"
           aria-label="切换菜单"
         >
-          <span class="material-symbols-outlined">
-            {{ isMobileMenuOpen ? 'close' : 'menu' }}
-          </span>
+          <AppIcon :name="isMobileMenuOpen ? 'close' : 'menu'" />
         </button>
       </div>
     </div>
@@ -77,32 +73,32 @@
         <div class="mobile-menu-header">
           <span class="mobile-menu-title">菜单导航</span>
           <button class="mobile-menu-close" @click="isMobileMenuOpen = false">
-            <span class="material-symbols-outlined">close</span>
+            <AppIcon name="close" />
           </button>
         </div>
         
         <div class="mobile-menu-search" @click="handleMobileSearch">
           <div class="search-box-wrapper mobile">
-            <span class="material-symbols-outlined search-icon text-[18px]">search</span>
+            <AppIcon name="search" class="search-icon text-[18px]" />
             <span class="search-placeholder">搜索文章...</span>
           </div>
         </div>
 
         <nav class="mobile-nav-links">
           <a href="/" class="mobile-nav-item" @click="isMobileMenuOpen = false">
-            <span class="material-symbols-outlined">home</span>
+            <AppIcon name="home" />
             首页
           </a>
           <a href="/docs" class="mobile-nav-item" @click="isMobileMenuOpen = false">
-            <span class="material-symbols-outlined">description</span>
+            <AppIcon name="description" />
             技术文档
           </a>
           <a href="/products" class="mobile-nav-item" @click="isMobileMenuOpen = false">
-            <span class="material-symbols-outlined">inventory_2</span>
+            <AppIcon name="inventory_2" />
             产品
           </a>
           <a href="/apps" class="mobile-nav-item" @click="isMobileMenuOpen = false">
-            <span class="material-symbols-outlined">apps</span>
+            <AppIcon name="apps" />
             应用
           </a>
         </nav>
@@ -375,7 +371,7 @@ onMounted(() => {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
-.switch-handle .material-symbols-outlined {
+.switch-handle .app-icon {
   font-size: 12px !important;
   display: flex;
   align-items: center;
@@ -480,7 +476,7 @@ onMounted(() => {
   transition: all 0.2s;
 }
 
-.mobile-nav-item .material-symbols-outlined {
+.mobile-nav-item .app-icon {
   font-size: 20px;
   opacity: 0.7;
 }
