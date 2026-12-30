@@ -4,8 +4,8 @@ category: 人工智能
 tags: [MCP, A2A, Spring AI, 多智能体, Java]
 description: MCP 管 Agent 调工具，A2A 管 Agent 找同事。本文用 Spring AI 2.1.1 搭一套三服务协作原型，讲清分工边界、无状态 MCP 配置、超时陷阱与安全清单，读完即可动手实践。
 author: smallyoung
-date: 2026-12-28
-dateModified: 2026-12-28
+date: 2026-12-30
+dateModified: 2026-12-30
 keywords: [MCP, A2A, Spring AI 2.1, 跨智能体协作, spring-ai-a2a, 无状态 MCP]
 cover: //cdn.smallyoung.cn/smallyoung_blog/mcp-a2a-spring/1.png
 ---
