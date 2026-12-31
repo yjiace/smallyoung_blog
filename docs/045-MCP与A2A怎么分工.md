@@ -1,5 +1,5 @@
 ---
-title: MMCP 与 A2A 到底怎么分工？用 Spring AI 2.1 搭一套跨智能体协作原型
+title: MCP 与 A2A 到底怎么分工？用 Spring AI 2.1 搭一套跨智能体协作原型
 category: 人工智能
 tags: [MCP, A2A, Spring AI, 多智能体, Java]
 description: MCP 管 Agent 调工具，A2A 管 Agent 找同事。本文用 Spring AI 2.1.1 搭一套三服务协作原型，讲清分工边界、无状态 MCP 配置、超时陷阱与安全清单，读完即可动手实践。
